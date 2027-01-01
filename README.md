@@ -14,6 +14,7 @@ Boards, adapters and 3D printed parts for automatic steering with [AgOpenGPS](ht
 | [TM171 adapter](tm171-adapter/README.md) | Puts a SYD Dynamics TM171 inclination sensor into the second F9P place | new version, not built yet |
 | [Spacers](spacers/README.md) | Parts for a 3D printer that hold the receiver, the sensor and the other modules | new, not printed yet |
 | [Cases](cases/README.md) | Three cases for the AiO board and a small one for a single UM982, for a 3D printer | new, not printed yet |
+| [23 position plug](ampseal-23/README.md) | The plug for the big connector of the AiO board, in parts for a 3D printer | new, not printed yet |
 | [Implement box](implement-box/README.md) | Makes an ISOBUS implement of a plain one, up to 16 outputs | an experiment, not built yet |
 | [Faceplate](hammond-faceplate/README.md) | The front of a Hammond case for the AiO board, for one or two antennas, as a circuit board or printed | two antennas and printed: new |
 | [AiO v4.5](aio-v4.5/) | The earlier modified board | |
@@ -38,7 +39,7 @@ The files in this repository are licensed under the [GNU General Public License 
 | Folder | Based on | License |
 | --- | --- | --- |
 | `aio-v8`, `aio-v4.5` | AiO v4.5 Standard board from [AgOpenGPS-Official/Boards](https://github.com/AgOpenGPS-Official/Boards), modified in 2026 by byTEK | GPL-3.0 |
-| `um982-adapter`, `tm171-adapter`, `spacers`, `cases` | | GPL-3.0 |
+| `um982-adapter`, `tm171-adapter`, `spacers`, `cases`, `ampseal-23` | | GPL-3.0 |
 | `hammond-faceplate` | [WildBuckwheat/AIO-Standard-Hammond-Faceplate](https://github.com/WildBuckwheat/AIO-Standard-Hammond-Faceplate), modified in 2026 and 2027 by byTEK | CERN-OHL-S-2.0 |
 | `implement-box` | [AgOpenOS](https://github.com/trueAnonymous808/AgOpenOS) | Apache-2.0 |
 
