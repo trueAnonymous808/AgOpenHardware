@@ -14,7 +14,7 @@ An AiO v4.5 Standard board with a second CAN for ISOBUS, its own fuse for the mo
 - **TERM 120**: put a jumper on it if the board is at one end of the CAN2 cable, leave it open if it is not.
 - The main plug has gold plated pins (TE 1-776087-1). A tin plated pin bears 8 A, a gold plated one 17 A, and the current of the board
   and of the Cytron comes in through one pin now.
-- Four holes of 2.4 mm for the [spacers under the TM171](../spacers/README.md).
+- Four holes of 2.4 mm for the screws of the [spacer under the TM171](../spacers/README.md).
 - The address pin of the ADS1115 (U20) is connected to ground. On the v4.5 it hung in the air.
 - Clearer print, and every lamp has its name.
 
@@ -53,7 +53,8 @@ plug last. The sockets of the fuses are 16 mm high, and a little more with the f
   which are in its way, and join the two points *solder for UM982 5V* on the underside.
 - With a **Keya motor** the Cytron stays away, and F2 can stay empty.
 - An **ADS1115 module** is only for a board without the chip U20. Both together answer to the same address and disturb each other.
-- **BYNAV_ONLY** (U16) is a supply for ByNav receivers. It sits where one of the four new holes is, so only three spacers fit beside it.
+- **BYNAV_ONLY** (U16) is a supply for ByNav receivers. It sits where one of the four new holes is, so the printed
+  spacer does not fit beside it: take metal ones on the other three holes then.
 
 The TM171 has not been tried on a tractor with this board. At the first start look in AgOpenGPS: the heading grows in a right turn, and the
 roll is positive when the right side is lower.
