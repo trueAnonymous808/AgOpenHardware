@@ -57,4 +57,21 @@ Print `um982-2-spacer.stl` only (36.1 x 25.2 x 2.6 mm, between receiver and adap
 - **On a v4.5, without a hole in the board:** only the upper screws. The spacer stands on the board, and the pins of the adapter hold it.
 - No longer screws: the two of a post could touch each other.
 
+## For the modules on the AiO V8
+
+![The spacers under the Cytron, the BNO085 and two F9P](modules.jpg)
+
+All are 11.0 mm high. Each post takes one screw from below, through the V8, and one from above, through the module.
+
+| File | For | Screws |
+| --- | --- | --- |
+| `cytron-spacer.stl`, **print two** | Cytron MD13S, one under each long side | 8 x M2.5 x 6 |
+| `bno085-spacer.stl` | BNO085 | 8 x M2 x 6 |
+| `ads1115-spacer.stl` | a separate ADS1115 module | 4 x M2 x 6 |
+| `f9p-spacer.stl`, one for each | Ardusimple F9P, in either place | 4 x M2.5 x 6 |
+
+- The holes are 1.7 mm for M2 and 2.1 mm for M2.5.
+- No M3 for the Cytron and the F9P: its head would lie on one of their parts.
+- The Teensy has no holes, and the long UM982EB board is held by its own socket; there are no spacers for them.
+
 > Nobody has printed them yet. They were compared with the drawings of the boards and the makers' data sheets.

@@ -38,7 +38,7 @@ Everything else is connected as on the v4.5, in the same places.
 2.54 mm if you need TERM 120, the contacts for the cable, and the modules you plug in.
 
 The two fuse sockets hook into each other: slide them together first, then press both in at once. Solder the small parts first and the main
-plug last. The sockets of the fuses are 16 mm high, and a little more with the fuses in: look whether your case has the room.
+plug last. The sockets of the fuses are 16 mm high, and a little more with the fuses in. They fit into a Hammond 1455Q2201 and into the [printed cases](../cases/README.md).
 
 ## What can be plugged in
 
@@ -48,7 +48,7 @@ plug last. The sockets of the fuses are 16 mm high, and a little more with the f
   *LEFT (ROVER) RelPosNED*. Beside a TM171 no BNO085 is needed.
 - **Two F9P** give heading and roll with two aerials. Then there is no room for the TM171.
 - An **Ardusimple F9P** needs rows of pins that point down, and its small switch on *5V=INPUT, IOREF=N/C*. Its aerial socket stands out about
-  11 mm past the board.
+  11 mm past the board; the cases have the room.
 - The **long UM982EB board** needs another order: solder in the socket H20 (2 x 14, 2.00 mm) yourself, leave out the rows P8, H7, H13 and P6,
   which are in its way, and join the two points *solder for UM982 5V* on the underside.
 - With a **Keya motor** the Cytron stays away, and F2 can stay empty.
