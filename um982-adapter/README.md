@@ -24,6 +24,11 @@ for hot summers:
 
 For example ARCTIC TP-3, strips of 120 x 20 mm, which can be cut with scissors. Put the pad in before you solder the receiver.
 
+**Heat sink on top.** Some sellers add a small aluminium heat sink to the WitMotion receiver, the one in the pictures. It is an extra, too. Clean the chip,
+stick the heat sink on in the middle, and keep it about 1 mm away from the two aerial sockets and from the heads of the screws. Bought separately:
+20 x 20 mm, 5 to 6 mm high, with its own adhesive; one of 22 mm does not fit between a screw head and an aerial socket. Its top is then about 25 mm
+above the AiO board. The size in the pictures (20 x 21 x 5 mm) was measured in the maker's picture, nobody states it.
+
 [Top](pictures/top.jpg) · [underside](pictures/bottom.jpg) · `earlier/` is the version before this one.
 Every contact is where it was there, and on the same wire.
 
