@@ -17,7 +17,7 @@ to lead the sensor out on a cable. The maker can solder the terminal, too: that 
 
 From below to above: AiO board, spacer, adapter, sensor. Take brass or stainless steel: there is a compass in the sensor.
 
-- **V8 or v4.5 with the printed spacer:** [see there](../spacers/README.md) for its screws and nuts. This is what the pictures show. On the v4.5
+- **V8 or v4.5 with the printed spacer:** [see there](../spacers/README.md) for its screws. This is what the pictures show. On the v4.5
   nothing has to be drilled, and nothing may be: a wire runs at one of the places.
 - **V8 with metal spacers:** 4 spacers M2, 11 mm, threaded at both ends (if they are hexagonal, 4 mm across at most), 4 screws M2 x 5 from below,
   4 screws M2 x 6 from above.

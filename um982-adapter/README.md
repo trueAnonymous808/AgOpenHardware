@@ -20,7 +20,7 @@ for hot summers:
 - **The receiver lies flat on the adapter:** a soft heat pad of 0.5 mm, about 20 x 20 mm. Paste is good here, too, if it does not conduct
   electricity: no silver paste, no liquid metal.
 - **The plastic of the row of pins lifts it by 2.5 mm:** a soft pad of 3 mm, or two of 1.5 mm on each other. Paste has to be a thick gap filler here.
-  The printed spacer goes around it, and four screws M2 x 8 hold the receiver.
+  The printed spacer goes around it, and two screws M2 x 6 from above and two from below hold it all together.
 
 For example ARCTIC TP-3, strips of 120 x 20 mm, which can be cut with scissors. Put the pad in before you solder the receiver.
 
