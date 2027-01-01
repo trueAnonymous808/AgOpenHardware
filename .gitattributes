@@ -1,0 +1,6 @@
+# Files for makers and printers are kept byte for byte
+*.csv -text
+*.stl binary
+*.zip binary
+*.jpg binary
+*.png binary

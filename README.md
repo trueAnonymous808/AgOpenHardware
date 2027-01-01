@@ -1,3 +1,48 @@
+# AgOpenHardware
+
+Boards, adapters and 3D printed parts for automatic steering with [AgOpenGPS](https://github.com/trueAnonymous808/AgOpenGPS),
+[AgOpenWeb](https://github.com/trueAnonymous808/AgOpenWeb) and [AgOpenOS](https://github.com/trueAnonymous808/AgOpenOS).
+
+[Magyarul](README.hu.md)
+
+![The AiO V8 with both adapters](aio-v8/pictures/front.jpg)
+
+| | What it is | State |
+| --- | --- | --- |
+| [AiO V8](aio-v8/README.md) | The steering board: an AiO v4.5 with a second CAN for ISOBUS and a fuse each for the board and the motor driver | new, not built yet |
+| [UM982 adapter](um982-adapter/README.md) | Puts a WitMotion UM982 receiver into the F9P place of an AiO board | new version, not built yet |
+| [TM171 adapter](tm171-adapter/README.md) | Puts a SYD Dynamics TM171 inclination sensor into the second F9P place | new version, not built yet |
+| [Spacers](spacers/README.md) | Two parts for a 3D printer that hold the receiver and the sensor | new, not printed yet |
+| [Implement box](implement-box/README.md) | Makes an ISOBUS implement of a plain one, up to 16 outputs | an experiment, not built yet |
+| [Faceplate](hammond-faceplate/) | The front of a Hammond case for the AiO board | |
+| [AiO v4.5](aio-v4.5/) | The earlier modified board | |
+
+> **Not built yet** means: the drawing passed all checks of the design program, but nobody has held one in hand. A first board can need a
+> correction. Look at the maker's preview before you order, and order few.
+
+## How to order a board
+
+The files are made for [JLCPCB](https://jlcpcb.com/); other makers take them, too.
+
+1. Upload the file that ends in `-gerber.zip`. Thickness 1.6 mm, two layers (the implement box: `gerbers.zip`, four layers).
+2. Choose the colour, it is not in the files: black for the AiO V8, white for the adapters. The print turns white or black by itself.
+3. If the maker is to solder the parts on, upload the files that end in `-BOM.csv` and `-CPL.csv`, too.
+
+## License
+
+The files in this repository are licensed under the [GNU General Public License v3.0](LICENSE), except the faceplate, which is under the
+[CERN Open Hardware Licence Version 2 - Strongly Reciprocal](LICENSES/CERN-OHL-S-2.0.txt), and the implement box, which is under the
+[Apache License 2.0](LICENSES/Apache-2.0.txt).
+
+| Folder | Based on | License |
+| --- | --- | --- |
+| `aio-v8`, `aio-v4.5` | AiO v4.5 Standard board from [AgOpenGPS-Official/Boards](https://github.com/AgOpenGPS-Official/Boards), modified in 2026 by byTEK | GPL-3.0 |
+| `um982-adapter`, `tm171-adapter`, `spacers` | | GPL-3.0 |
+| `hammond-faceplate` | [WildBuckwheat/AIO-Standard-Hammond-Faceplate](https://github.com/WildBuckwheat/AIO-Standard-Hammond-Faceplate), modified in 2026 by byTEK | CERN-OHL-S-2.0 |
+| `implement-box` | [AgOpenOS](https://github.com/trueAnonymous808/AgOpenOS) | Apache-2.0 |
+
+The hardware is provided without any warranty.
+
 <pre>
 Szia!
 Hello!
@@ -19,15 +64,3 @@ Hello!
 ⠀⠀⠀⠀⠀⢠⠊⠀⠀⠀⠀⠀⢸⡐⠢⣌⢒⠤⢄⡠⢓⣤⣀⠜⠀⠁⠀⠀⠀⠀
 ⠀⠀⠀⠀⣰⣧⣤⣼⣤⡤⠤⠒⢉⣡⣀⣆⣹⣖⢋⣠⠼⠚⠉⠲⢄⡀⠀⢀⡀
 </pre>
-
-## License
-
-The files in this repository are licensed under the [GNU General Public License v3.0](LICENSE), except the faceplate, which is under the [CERN Open Hardware Licence Version 2 - Strongly Reciprocal](LICENSES/CERN-OHL-S-2.0.txt).
-
-| File | Based on | License |
-| --- | --- | --- |
-| `gerber/PCB.zip` | AiO v4.5 Standard board from [AgOpenGPS-Official/Boards](https://github.com/AgOpenGPS-Official/Boards), modified in 2026 by byTEK | GPL-3.0 |
-| `gerber/Gerber_PCB_AIO_Hammond_Faceplate.zip` | [WildBuckwheat/AIO-Standard-Hammond-Faceplate](https://github.com/WildBuckwheat/AIO-Standard-Hammond-Faceplate), modified in 2026 by byTEK | CERN-OHL-S-2.0 |
-| `gerber/Gerber_TM171_adapter.zip`, `gerber/Gerber_UM982_adapter.zip` | | GPL-3.0 |
-
-The hardware is provided without any warranty.
