@@ -12,7 +12,7 @@ Boards, adapters and 3D printed parts for automatic steering with [AgOpenGPS](ht
 | [AiO V8](aio-v8/README.md) | The steering board: an AiO v4.5 with a second CAN for ISOBUS and a fuse each for the board and the motor driver | new, not built yet |
 | [UM982 adapter](um982-adapter/README.md) | Puts a WitMotion UM982 receiver into the F9P place of an AiO board | new version, not built yet |
 | [TM171 adapter](tm171-adapter/README.md) | Puts a SYD Dynamics TM171 inclination sensor into the second F9P place | new version, not built yet |
-| [Spacers](spacers/README.md) | Two parts for a 3D printer that hold the receiver and the sensor | new, not printed yet |
+| [Spacers](spacers/README.md) | Parts for a 3D printer that hold the receiver (two ways) and the sensor | new, not printed yet |
 | [Implement box](implement-box/README.md) | Makes an ISOBUS implement of a plain one, up to 16 outputs | an experiment, not built yet |
 | [Faceplate](hammond-faceplate/) | The front of a Hammond case for the AiO board | |
 | [AiO v4.5](aio-v4.5/) | The earlier modified board | |

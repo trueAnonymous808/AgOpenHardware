@@ -12,7 +12,7 @@ az [AgOpenWeb](https://github.com/trueAnonymous808/AgOpenWeb) és az [AgOpenOS](
 | [AiO V8](aio-v8/README.md) | A kormányzás panelje: AiO v4.5 második CAN-nel az ISOBUS-hoz, külön biztosítékkal a panelnek és a motorvezérlőnek | új, még nem készült el |
 | [UM982 adapter](um982-adapter/README.md) | WitMotion UM982 vevő az AiO panel F9P-helyére | új változat, még nem készült el |
 | [TM171 adapter](tm171-adapter/README.md) | SYD Dynamics TM171 dőlésérzékelő a másik F9P-helyre | új változat, még nem készült el |
-| [Távtartók](spacers/README.md) | Két nyomtatható alkatrész, ami a vevőt és az érzékelőt tartja | új, még nem volt kinyomtatva |
+| [Távtartók](spacers/README.md) | Nyomtatható alkatrészek, amik a vevőt (kétféleképpen) és az érzékelőt tartják | új, még nem volt kinyomtatva |
 | [Munkagép-doboz](implement-box/README.md) | Sima munkagépből ISOBUS-osat csinál, legfeljebb 16 kimenettel | kísérlet, még nem készült el |
 | [Előlap](hammond-faceplate/) | Hammond doboz előlapja az AiO panelhez | |
 | [AiO v4.5](aio-v4.5/) | A korábbi módosított panel | |

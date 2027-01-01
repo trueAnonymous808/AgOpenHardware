@@ -5,7 +5,7 @@ Puts a WitMotion UM982 receiver (WTRTK-982) into the F9P place of an AiO board: 
 ![The adapter with its receiver](pictures/assembled.jpg)
 
 It goes into the lower place, *RIGHT (MOVING BASE) PVT*. Its rows of pins hold it in the AiO board. Four holes of 2.2 mm are
-below the receiver's own, for the [printed spacer](../spacers/README.md) and its screws.
+below the receiver's own, for the screws of the [printed parts](../spacers/README.md).
 
 ## Order it
 
@@ -20,7 +20,7 @@ for hot summers:
 - **The receiver lies flat on the adapter:** a soft heat pad of 0.5 mm, about 20 x 20 mm. Paste is good here, too, if it does not conduct
   electricity: no silver paste, no liquid metal.
 - **The plastic of the row of pins lifts it by 2.5 mm:** a soft pad of 3 mm, or two of 1.5 mm on each other. Paste has to be a thick gap filler here.
-  The printed spacer goes around it, and two screws M2 x 6 from above and two from below hold it all together.
+  The printed spacer goes around it. There are two ways to screw it together: [all from above, or from both sides](../spacers/README.md).
 
 For example ARCTIC TP-3, strips of 120 x 20 mm, which can be cut with scissors. Put the pad in before you solder the receiver.
 
