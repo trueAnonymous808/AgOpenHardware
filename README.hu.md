@@ -1,9 +1,9 @@
 # AgOpenHardware
 
+[English](README.md) · **Magyar** · [Русский](README.ru.md)
+
 Panelek, adapterek és 3D nyomtatható alkatrészek az automata kormányzáshoz, az [AgOpenGPS](https://github.com/trueAnonymous808/AgOpenGPS),
 az [AgOpenWeb](https://github.com/trueAnonymous808/AgOpenWeb) és az [AgOpenOS](https://github.com/trueAnonymous808/AgOpenOS) mellé.
-
-[In English](README.md)
 
 ![Az AiO V8 a két adapterrel](aio-v8/pictures/front.jpg)
 

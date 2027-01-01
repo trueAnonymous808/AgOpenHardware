@@ -1,9 +1,9 @@
 # AgOpenHardware
 
+**English** · [Magyar](README.hu.md) · [Русский](README.ru.md)
+
 Boards, adapters and 3D printed parts for automatic steering with [AgOpenGPS](https://github.com/trueAnonymous808/AgOpenGPS),
 [AgOpenWeb](https://github.com/trueAnonymous808/AgOpenWeb) and [AgOpenOS](https://github.com/trueAnonymous808/AgOpenOS).
-
-[Magyarul](README.hu.md)
 
 ![The AiO V8 with both adapters](aio-v8/pictures/front.jpg)
 
@@ -29,6 +29,13 @@ The files are made for [JLCPCB](https://jlcpcb.com/); other makers take them, to
 1. Upload the file that ends in `-gerber.zip`. Thickness 1.6 mm, two layers (the implement box: `gerbers.zip`, four layers).
 2. Choose the colour, it is not in the files: black for the AiO V8, white for the adapters. The print turns white or black by itself.
 3. If the maker is to solder the parts on, upload the files that end in `-BOM.csv` and `-CPL.csv`, too.
+
+## The most important points
+
+- **A cable made for the v4.5 has the Cytron's 12 V on contact 18. Take it out before you plug the cable into a V8**, or the 12 V goes onto the CAN.
+- The UM982 adapter goes into the lower place (*RIGHT (MOVING BASE) PVT*), the TM171 adapter into the upper one (*LEFT (ROVER) RelPosNED*).
+- The TM171 is built up like this, from the bottom: AiO board, spacer, adapter, sensor.
+- Print the spacers in PETG or ASA. PLA goes soft in the heat of a cab.
 
 ## License
 
